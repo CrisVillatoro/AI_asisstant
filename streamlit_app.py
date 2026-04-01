@@ -1162,8 +1162,41 @@ Could you rephrase your question to focus on one of these areas? Or try one of t
         # Hero title section - always visible
         st.markdown("""
         <div class="glass-card">
-            <h1 class="hero-title">AI Knowledge Assistant</h1>
+            <h1 class="hero-title">AI Knowledge Assistant for Operations & Maintenance</h1>
             <p class="hero-subtitle">Enterprise Document Intelligence • GenAI • RAG Architecture</p>
+        </div>
+        """, unsafe_allow_html=True)
+        
+        # Professional Introduction Section
+        st.markdown("""
+        <div class="glass-card" style="margin-top: 1rem;">
+            <h3 style="color: var(--text-primary); margin-bottom: 1rem;">🚀 Enterprise AI MVP – Demonstration Project</h3>
+            <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 1rem;">
+                This prototype showcases how a Generative AI assistant can support internal knowledge retrieval in operational environments.
+            </p>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
+                <div>
+                    <h4 style="color: #3b82f6; margin-bottom: 0.5rem;">🎯 Key Capabilities</h4>
+                    <ul style="color: var(--text-secondary); font-size: 0.95rem; margin: 0; padding-left: 1.2rem;">
+                        <li>Natural language question answering over internal documents</li>
+                        <li>Grounded responses based on retrieved content</li>
+                        <li>Transparent source display to reduce hallucinations</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: #0ea5e9; margin-bottom: 0.5rem;">🏢 Enterprise Use Cases</h4>
+                    <ul style="color: var(--text-secondary); font-size: 0.95rem; margin: 0; padding-left: 1.2rem;">
+                        <li>Aviation maintenance procedures</li>
+                        <li>Operations & compliance documentation</li>
+                        <li>Standard operating procedures (SOPs)</li>
+                    </ul>
+                </div>
+            </div>
+            <div style="background: rgba(255, 193, 7, 0.1); border-left: 4px solid #ffc107; padding: 1rem; margin-top: 1rem; border-radius: 0 8px 8px 0;">
+                <p style="color: #ffc107; font-weight: 600; margin: 0;">
+                    ⚠️ Prototype Notice: This is a demonstration for portfolio purposes. Outputs should be validated in critical workflows.
+                </p>
+            </div>
         </div>
         """, unsafe_allow_html=True)
         
